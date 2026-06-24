@@ -1,0 +1,33 @@
+/* App.css */
+.calculator-container {
+  text-align: center;
+  margin-top: 50px;
+  font-family: Arial, sans-serif;
+}
+
+.input-box {
+  padding: 8px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.calc-button {
+  padding: 8px 15px;
+  margin-left: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: #7f9fc2; /* Basic blue color */
+  color: rgb(152, 27, 27);
+  border: none;
+  border-radius: 4px;
+}
+
+.calc-button:hover {
+  background-color: #23394f; /* Darker blue when mouse is over it */
+}
+
+.result-text {
+  margin-top: 20px;
+  color: #610909;
+}
